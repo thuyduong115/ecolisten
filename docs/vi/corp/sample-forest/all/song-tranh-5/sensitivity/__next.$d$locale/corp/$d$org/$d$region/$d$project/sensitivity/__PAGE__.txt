@@ -3,11 +3,11 @@
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
 f:"/ecolisten/_next/static/chunks/2om7cvl8k3xrw.js"
-10:"/ecolisten/_next/static/chunks/3ftu82fjoglx_.js"
-11:"/ecolisten/_next/static/chunks/33d_q1c4gq02q.js"
+10:"/ecolisten/_next/static/chunks/0h__bbr1861mx.js"
+11:"/ecolisten/_next/static/chunks/0ilmu56ved_xc.js"
 12:I[39778,["$f","$10","$11"],"CorpShell"]
 17:I[47257,["$4"],"ClientPageRoot"]
-18:"/ecolisten/_next/static/chunks/1qc4h6jxiletg.js"
+18:"/ecolisten/_next/static/chunks/20vosl7bv3sq_.js"
 19:I[21131,["$f","$10","$11","$18"],"default"]
 1c:I[97367,["$4"],"OutletBoundary"]
 1d:"$Sreact.suspense"
@@ -20,14 +20,14 @@ f:"/ecolisten/_next/static/chunks/2om7cvl8k3xrw.js"
 8:X
 8:C
 9:X
-16:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L17",null,{"Component":"$19","serverProvidedParams":{"searchParams":{},"params":{"locale":"vi","org":"sample-forest","region":"all","project":"song-tranh-5"},"promises":["$@1a","$@1b"]}}],[["$","link","0",{"rel":"stylesheet","href":"/ecolisten/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next"}],["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/1qc4h6jxiletg.js","async":true}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$9"}}]]
+16:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L17",null,{"Component":"$19","serverProvidedParams":{"searchParams":{},"params":{"locale":"vi","org":"sample-forest","region":"all","project":"song-tranh-5"},"promises":["$@1a","$@1b"]}}],[["$","link","0",{"rel":"stylesheet","href":"/ecolisten/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next"}],["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/20vosl7bv3sq_.js","async":true}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$9"}}]]
 14:[["children",{"s":"sensitivity","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@15","v":"$8","s":"$9"},"c":"$Q16"}]]
-e:[["children",{"s":{"n":"project","t":"d","k":"song-tranh-5","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[[["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/3ftu82fjoglx_.js","async":true}],["$","script","script-1",{"src":"/ecolisten/_next/static/chunks/33d_q1c4gq02q.js","async":true}]],["$","$L12",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}]]}],"p":"$@13","v":null,"s":"$9"},"c":"$Q14"}]]
+e:[["children",{"s":{"n":"project","t":"d","k":"song-tranh-5","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[[["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/0h__bbr1861mx.js","async":true}],["$","script","script-1",{"src":"/ecolisten/_next/static/chunks/0ilmu56ved_xc.js","async":true}]],["$","$L12",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}]]}],"p":"$@13","v":null,"s":"$9"},"c":"$Q14"}]]
 c:[["children",{"s":{"n":"region","t":"d","k":"all","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
 a:[["children",{"s":{"n":"org","t":"d","k":"sample-forest","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"corp","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"vi","s":[]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"EcoListen: lắng nghe trước khi xây"}],["$","meta","1",{"name":"description","content":"Dự án năng lượng, âm thanh rừng và phản ánh của người dân ở cùng một nơi. Bản demo giai đoạn 0 với dữ liệu mẫu."}],["$","link","2",{"rel":"icon","href":"/ecolisten/ecolisten-mark.svg"}],["$","$L24","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@25","v":null,"s":"$9"}},"u":"$@26","b":"PEh6VgIWe-zSi-5fP5CK9"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"EcoListen: lắng nghe trước khi xây"}],["$","meta","1",{"name":"description","content":"Dự án năng lượng, âm thanh rừng và phản ánh của người dân ở cùng một nơi. Bản demo giai đoạn 0 với dữ liệu mẫu."}],["$","link","2",{"rel":"icon","href":"/ecolisten/ecolisten-mark.svg"}],["$","$L24","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@25","v":null,"s":"$9"}},"u":"$@26","b":"nZ4CmlJYFvTjT1C66rW9C"}
 1a:{}
 1b:"$16:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 1e:null

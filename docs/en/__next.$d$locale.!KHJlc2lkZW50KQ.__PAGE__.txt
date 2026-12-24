@@ -1,13 +1,13 @@
 3:"$Sreact.fragment"
 4:"/ecolisten/_next/static/chunks/2om7cvl8k3xrw.js"
-5:"/ecolisten/_next/static/chunks/2z4kflkfvhjf3.js"
-6:"/ecolisten/_next/static/chunks/33d_q1c4gq02q.js"
+5:"/ecolisten/_next/static/chunks/3ymj7j2vno3d2.js"
+6:"/ecolisten/_next/static/chunks/0ilmu56ved_xc.js"
 7:I[95242,["$4","$5","$6"],"ResidentShell"]
 8:"/ecolisten/_next/static/chunks/12zzghlqdi8c5.js"
 9:I[39756,["$8"],"default"]
 a:I[37457,["$8"],"default"]
 e:I[47257,["$8"],"ClientPageRoot"]
-f:"/ecolisten/_next/static/chunks/130hjbl9q8o_-.js"
+f:"/ecolisten/_next/static/chunks/33ed5i6azxl-k.js"
 10:I[12140,["$4","$5","$6","$f"],"default"]
 13:I[97367,["$8"],"OutletBoundary"]
 14:"$Sreact.suspense"
@@ -18,10 +18,10 @@ f:"/ecolisten/_next/static/chunks/130hjbl9q8o_-.js"
 1b:I[27201,["$8"],"IconMark"]
 :HL["/ecolisten/_next/static/chunks/2jhwthw-wq2lq.css","style"]
 c:X
-d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$Le",null,{"Component":"$10","serverProvidedParams":{"searchParams":{},"params":{"locale":"en"},"promises":["$@11","$@12"]}}],[["$","link","0",{"rel":"stylesheet","href":"/ecolisten/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next"}],["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/130hjbl9q8o_-.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$c"}}]]
-2:[["children",{"s":"(resident)","h":64,"d":{"r":["$","$3","c",{"children":[[["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/2z4kflkfvhjf3.js","async":true}],["$","script","script-1",{"src":"/ecolisten/_next/static/chunks/33d_q1c4gq02q.js","async":true}]],["$","$L7",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"}]]
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$Le",null,{"Component":"$10","serverProvidedParams":{"searchParams":{},"params":{"locale":"en"},"promises":["$@11","$@12"]}}],[["$","link","0",{"rel":"stylesheet","href":"/ecolisten/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next"}],["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/33ed5i6azxl-k.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$c"}}]]
+2:[["children",{"s":"(resident)","h":64,"d":{"r":["$","$3","c",{"children":[[["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/3ymj7j2vno3d2.js","async":true}],["$","script","script-1",{"src":"/ecolisten/_next/static/chunks/0ilmu56ved_xc.js","async":true}]],["$","$L7",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"EcoListen: listen before building"}],["$","meta","1",{"name":"description","content":"Energy projects, forest sounds and resident reports in one place. Phase-0 demo with sample data."}],["$","link","2",{"rel":"icon","href":"/ecolisten/ecolisten-mark.svg"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$c"}},"u":"$@1d","b":"PEh6VgIWe-zSi-5fP5CK9"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"EcoListen: listen before building"}],["$","meta","1",{"name":"description","content":"Energy projects, forest sounds and resident reports in one place. Phase-0 demo with sample data."}],["$","link","2",{"rel":"icon","href":"/ecolisten/ecolisten-mark.svg"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$c"}},"u":"$@1d","b":"nZ4CmlJYFvTjT1C66rW9C"}
 11:{}
 12:"$d:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 15:null
