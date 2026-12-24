@@ -1,9 +1,0 @@
-project_name,lat,lon,precision,source,note
-Song Bung 6,15.81824,107.77964,site,https://www.openstreetmap.org/way/1270939020,OSM power=plant "Nhà máy thủy điện Sông Bung 6"; matches Wikidata Q49055588
-Za Hung,15.84768,107.65381,site,https://www.openstreetmap.org/way/624211580,OSM power=plant "Nhà máy thủy điện ZaHưng"; matches Wikidata Q30920401
-Dak Mi 4C,15.46376,107.92915,site,https://www.openstreetmap.org/way/878175633,OSM power=plant "Nhà máy thủy điện Đăk Mi 4C"
-Dak Di 1,15.0389,108.1069,site,https://www.gem.wiki/Dak_Di_1_hydroelectric_plant,Global Energy Monitor marks the coordinate as exact
-Nuoc Che,15.3487,107.8412,approximate,https://www.gem.wiki/Nuoc_Che_hydroelectric_plant,Global Energy Monitor marks the coordinate as approximate
-Khe Dien,15.688,107.9436,estimated,https://www.openstreetmap.org/#map=15/15.688/107.9436,Unnamed OSM dam on Suối Khe Diên in Quế Phước; name not confirmed
-Dak Di 2,15.0442,108.1045,estimated,https://www.openstreetmap.org/#map=15/15.0442/108.1045,Unnamed OSM dam on Suối Đăk Di next to Đăk Di 1; which of the two dams belongs to Đăk Di 2 is not confirmed
-Phu Ninh,15.507,108.4643,estimated,https://www.openstreetmap.org/#map=15/15.507/108.4643,Unnamed OSM hydro plant at the Phú Ninh reservoir dam
