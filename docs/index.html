@@ -1,3 +1,18 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>EcoListen</title>
-<meta http-equiv="refresh" content="0; url=/ecolisten/vi/"><link rel="canonical" href="/ecolisten/vi/"></head>
-<body><a href="/ecolisten/vi/">EcoListen</a></body></html>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>EcoListen</title><script data-entry="P0-55">(function(){var localeTarget=function localeTarget(path, base, languages) {
+  var locales = ["vi", "en", "ko"];
+  var home = "/about/";
+  if (path !== base && path.indexOf(base + "/") !== 0) return null;
+  var rest = path.slice(base.length) || "/";
+  if (locales.indexOf(rest.split("/")[1]) >= 0) return null;
+  var locale = "vi";
+  for (var i = 0; i < languages.length; i++) {
+    var l = String(languages[i]).toLowerCase().split("-")[0];
+    if (locales.indexOf(l) >= 0) {
+      locale = l;
+      break;
+    }
+  }
+  if (rest === "/") rest = home;
+  if (rest.charAt(rest.length - 1) !== "/") rest += "/";
+  return base + "/" + locale + rest;
+};var t=localeTarget(location.pathname,"/ecolisten",navigator.languages||[navigator.language||"vi"]);if(t)location.replace(t+location.search+location.hash);})();</script><noscript><meta http-equiv="refresh" content="0; url=/ecolisten/vi/about/"></noscript></head><body><a href="/ecolisten/vi/about/">EcoListen</a></body></html>
