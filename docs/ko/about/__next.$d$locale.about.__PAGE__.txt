@@ -5,7 +5,7 @@
 b:I[47257,["$4"],"ClientPageRoot"]
 c:"/ecolisten/_next/static/chunks/2om7cvl8k3xrw.js"
 d:"/ecolisten/_next/static/chunks/3vcv1ew7cytxr.js"
-e:"/ecolisten/_next/static/chunks/4180c437_6ytc.js"
+e:"/ecolisten/_next/static/chunks/440_1mtnfqh9h.js"
 f:"/ecolisten/_next/static/chunks/33d_q1c4gq02q.js"
 10:I[93971,["$c","$d","$e","$f"],"default"]
 13:I[97367,["$4"],"OutletBoundary"]
@@ -19,10 +19,10 @@ f:"/ecolisten/_next/static/chunks/33d_q1c4gq02q.js"
 8:X
 8:C
 9:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$Lb",null,{"Component":"$10","serverProvidedParams":{"searchParams":{},"params":{"locale":"ko"},"promises":["$@11","$@12"]}}],[["$","link","0",{"rel":"stylesheet","href":"/ecolisten/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next"}],["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/3vcv1ew7cytxr.js","async":true}],["$","script","script-1",{"src":"/ecolisten/_next/static/chunks/4180c437_6ytc.js","async":true}],["$","script","script-2",{"src":"/ecolisten/_next/static/chunks/33d_q1c4gq02q.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$9"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$Lb",null,{"Component":"$10","serverProvidedParams":{"searchParams":{},"params":{"locale":"ko"},"promises":["$@11","$@12"]}}],[["$","link","0",{"rel":"stylesheet","href":"/ecolisten/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next"}],["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/3vcv1ew7cytxr.js","async":true}],["$","script","script-1",{"src":"/ecolisten/_next/static/chunks/440_1mtnfqh9h.js","async":true}],["$","script","script-2",{"src":"/ecolisten/_next/static/chunks/33d_q1c4gq02q.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$9"}}]]
 2:[["children",{"s":"about","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ko","s":[]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"EcoListen: 짓기 전에 듣기"}],["$","meta","1",{"name":"description","content":"에너지 사업, 숲의 소리, 주민 신고를 한곳에서. 예시 데이터로 만든 0단계 데모입니다."}],["$","link","2",{"rel":"icon","href":"/ecolisten/ecolisten-mark.svg"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"Zxm00eNZmLSymixRtKvdz"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"EcoListen: 짓기 전에 듣기"}],["$","meta","1",{"name":"description","content":"에너지 사업, 숲의 소리, 주민 신고를 한곳에서. 예시 데이터로 만든 0단계 데모입니다."}],["$","link","2",{"rel":"icon","href":"/ecolisten/ecolisten-mark.svg"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"VBLhuSeIGE68PtgjXIGP4"}
 11:{}
 12:"$a:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 15:null

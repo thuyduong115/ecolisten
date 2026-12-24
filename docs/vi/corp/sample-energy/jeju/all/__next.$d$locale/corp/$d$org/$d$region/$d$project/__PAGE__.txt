@@ -3,7 +3,7 @@
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
 f:"/ecolisten/_next/static/chunks/2om7cvl8k3xrw.js"
-10:"/ecolisten/_next/static/chunks/17tthvs9ma485.js"
+10:"/ecolisten/_next/static/chunks/3ftu82fjoglx_.js"
 11:"/ecolisten/_next/static/chunks/33d_q1c4gq02q.js"
 12:I[39778,["$f","$10","$11"],"CorpShell"]
 15:I[47257,["$4"],"ClientPageRoot"]
@@ -21,12 +21,12 @@ f:"/ecolisten/_next/static/chunks/2om7cvl8k3xrw.js"
 8:C
 9:X
 14:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L15",null,{"Component":"$17","serverProvidedParams":{"searchParams":{},"params":{"locale":"vi","org":"sample-energy","region":"jeju","project":"all"},"promises":["$@18","$@19"]}}],[["$","link","0",{"rel":"stylesheet","href":"/ecolisten/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next"}],["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/1aw_7h01tn7h4.js","async":true}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":"$@1d","v":null,"s":"$9"}}]]
-e:[["children",{"s":{"n":"project","t":"d","k":"all","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[[["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/17tthvs9ma485.js","async":true}],["$","script","script-1",{"src":"/ecolisten/_next/static/chunks/33d_q1c4gq02q.js","async":true}]],["$","$L12",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}]]}],"p":"$@13","v":null,"s":"$9"},"c":"$Q14"}]]
+e:[["children",{"s":{"n":"project","t":"d","k":"all","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[[["$","script","script-0",{"src":"/ecolisten/_next/static/chunks/3ftu82fjoglx_.js","async":true}],["$","script","script-1",{"src":"/ecolisten/_next/static/chunks/33d_q1c4gq02q.js","async":true}]],["$","$L12",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}]]}],"p":"$@13","v":null,"s":"$9"},"c":"$Q14"}]]
 c:[["children",{"s":{"n":"region","t":"d","k":"jeju","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
 a:[["children",{"s":{"n":"org","t":"d","k":"sample-energy","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"corp","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"vi","s":[]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"EcoListen: lắng nghe trước khi xây"}],["$","meta","1",{"name":"description","content":"Dự án năng lượng, âm thanh rừng và phản ánh của người dân ở cùng một nơi. Bản demo giai đoạn 0 với dữ liệu mẫu."}],["$","link","2",{"rel":"icon","href":"/ecolisten/ecolisten-mark.svg"}],["$","$L22","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@23","v":null,"s":"$9"}},"u":"$@24","b":"Zxm00eNZmLSymixRtKvdz"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"EcoListen: lắng nghe trước khi xây"}],["$","meta","1",{"name":"description","content":"Dự án năng lượng, âm thanh rừng và phản ánh của người dân ở cùng một nơi. Bản demo giai đoạn 0 với dữ liệu mẫu."}],["$","link","2",{"rel":"icon","href":"/ecolisten/ecolisten-mark.svg"}],["$","$L22","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@23","v":null,"s":"$9"}},"u":"$@24","b":"VBLhuSeIGE68PtgjXIGP4"}
 18:{}
 19:"$14:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 1c:null
