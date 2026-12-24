@@ -42,7 +42,8 @@
     "reset": "Thử lại",
     "code": "Mã nguồn",
     "loading": "Đang tải…",
-    "error": "Không tải được dữ liệu. Vui lòng tải lại trang."
+    "error": "Không tải được dữ liệu. Vui lòng tải lại trang.",
+    "fallback": "Đang dùng bản đồ dự phòng. Đường bộ và sông được giản lược."
   },
   "en": {
     "tag": "Interactive demo",
@@ -87,7 +88,8 @@
     "reset": "Restart",
     "code": "Source code",
     "loading": "Loading…",
-    "error": "Could not load data. Reload this page."
+    "error": "Could not load data. Reload this page.",
+    "fallback": "Using the fallback map with simplified roads and rivers."
   },
   "ko": {
     "tag": "인터랙티브 데모",
@@ -132,6 +134,7 @@
     "reset": "다시 시작",
     "code": "소스 코드",
     "loading": "불러오는 중…",
-    "error": "데이터를 불러올 수 없습니다. 새로고침하세요."
+    "error": "데이터를 불러올 수 없습니다. 새로고침하세요.",
+    "fallback": "도로와 하천을 단순화한 대체 지도를 사용 중입니다."
   }
 }

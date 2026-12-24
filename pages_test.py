@@ -36,5 +36,11 @@ with sync_playwright() as pw:
                     assert page.locator("[aria-current=step]").get_attribute("data-step") == str(step)
                 assert not page.locator("#advance").count()
         print(width, lang, "42 projects, 13 decisions, review flow OK")
+    page.route("https://tile.openstreetmap.org/**", lambda route: route.abort())
+    page.reload(wait_until="domcontentloaded")
+    page.locator("#tileStatus").wait_for()
+    assert page.locator(".leaflet-overlay-pane path").count() >= 3, "missing fallback geography"
+    assert page.locator(".plant").count() == 42
+    print("Offline map layers OK")
     assert not errors, errors
     browser.close()

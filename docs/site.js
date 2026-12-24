@@ -24,6 +24,43 @@ function render() {
   ({resident: residentView, corp: decisionView, admin: reviewView})[role](view);
 }
 
+// Natural Earth 1:10m countries, roads and rivers clipped to the region.
+// Commune labels use the same public reference table as the project export.
+let regionalData;
+async function fallback(target, tiles, status) {
+  target.removeLayer(tiles);
+  target.attributionControl.addAttribution('<a href="https://www.naturalearthdata.com/">Natural Earth</a> · HDX');
+  try {
+    regionalData ??= fetch('./region.json').then(r=>r.json());
+    const data = await regionalData;
+    if (target !== map) return;
+    target.getContainer().style.background='#c6e3ed';
+    const layer = (key,style) => L.geoJSON(data[key], {interactive:false,style}).addTo(target);
+    layer('admin_0_countries',{color:'#91a885',weight:1.4,fillColor:'#e6efdc',fillOpacity:1});
+    layer('roads',{color:'#fff',weight:1.6});
+    layer('rivers_lake_centerlines',{color:'#7fbedb',weight:1.7});
+    const labels=L.layerGroup().addTo(target);
+    function labelPlaces(){
+      labels.clearLayers();
+      const used=[];
+      // Leave room around each label, even on small screens.
+      for(const [name,lat,lon] of data.labels){
+        const pos=target.latLngToLayerPoint([lat,lon]);
+        if(used.some(q=>Math.abs(q.x-pos.x)<100 && Math.abs(q.y-pos.y)<42)) continue;
+        used.push(pos);
+        const icon=L.divIcon({className:'place',html:name,iconSize:[100,18],iconAnchor:[50,-12]});
+        L.marker([lat,lon],{icon,interactive:false,keyboard:false,zIndexOffset:-1000}).addTo(labels);
+      }
+    }
+    target.on('zoomend',labelPlaces);
+    labelPlaces();
+    status.textContent=t.fallback;
+  } catch {
+    regionalData = null;
+    status.textContent=t.offline;
+  }
+}
+
 function residentView(view) {
   const list = projects.filter(p => stage==='all'||p.stage===stage);
   view.innerHTML = `<h2>${t.map}</h2><div class="filters">${stages.map(s =>
@@ -37,8 +74,7 @@ function residentView(view) {
     maxZoom:19, attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
   }).addTo(map);
   const status=view.querySelector('#tileStatus');
-  tiles.on('tileerror',()=>{status.textContent=t.offline;});
-  tiles.on('tileload',()=>{status.textContent='';});
+  tiles.once('tileerror',()=>{if(map?.hasLayer(tiles)) fallback(map,tiles,status);});
   map.fitBounds(list.map(p=>p.point),{padding:[24,24]});
   const groups = new Map();
   list.forEach(p=>{
@@ -95,7 +131,7 @@ async function start() {
   lang.disabled=true;
   try {
     [messages,projects]=await Promise.all(['messages','projects'].map(async file=>{
-      const res=await fetch('./'+file+'.json');
+      const res=await fetch('./'+file+'.json?v=2');
       if(!res.ok) throw Error(file);
       return res.json();
     }));

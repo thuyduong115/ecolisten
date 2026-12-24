@@ -73,3 +73,4 @@ summary span{max-width:44%}
 .flow{display:flex;flex-direction:column-reverse}
 .actions{width:100%}
 }
+.place{color:#47624c;text-align:center;font:600 11px system-ui;text-shadow:0 0 3px white,0 0 4px white;pointer-events:none}
